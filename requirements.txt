@@ -1,0 +1,4 @@
+ultralytics==8.4.50
+opencv-python==4.13.0.92
+polars==2.2.0
+Pillow==12.2.0
